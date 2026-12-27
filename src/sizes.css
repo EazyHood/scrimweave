@@ -1,0 +1,231 @@
+@media screen and (min-width:1150px) and (max-height:795px){
+  .top .wrap{height:60px}.timeline{min-height:65px}.status-line{min-height:46px}
+  .practice{padding-block:12px 14px}.practice>header{padding-bottom:5px}
+  .practice .goal{padding:11px 0 13px}.goal .wide{margin-top:8px;min-height:40px;padding-block:9px}
+  .practice .tests{padding-top:7px}.trial-row{min-height:34px}.practice>small{margin-top:4px}
+  .field{padding-block:19px;gap:12px}.lineup{margin-top:16px}
+}
+@media screen and (max-width:1180px){
+  .wrap{width:94%}.tab{padding-inline:10px;font-size:14px}
+  .top .wrap{gap:14px}.actions{gap:1px}.actions i{margin:0 3px}
+  .file{margin-left:4px;padding-inline:9px}
+  .coverage{gap:17px;grid-template-columns:minmax(0,1.57fr) minmax(328px,1fr)}
+  .field{padding-inline:26px}.read{gap:24px}
+  .net-role,.net-token{gap:9px;font-size:17px}
+  .net-role{padding-left:16px;padding-right:9px}.net-role .role-symbol{width:24px}
+  .net-token .patch{width:23px;height:23px}
+  .assign th,.assign td{padding:10px}.assign th:first-child{width:11%}
+  .assign td>span,.role{gap:6px}
+  .phases{gap:16px 14px}
+  .turns{padding:15px}.step{font-size:13px;gap:7px;grid-template-columns:18px 7px minmax(0,.9fr) 16px minmax(0,1fr)}
+  .scope{gap:16px}
+}
+@media screen and (max-width:1000px){
+  .brand strong{font-size:21px}.mark{width:34px}
+  .tab{padding-inline:8px;gap:5px}.tab svg{display:none}
+  .top .wrap{height:64px}.top nav{gap:2px}.actions>i{display:none}
+  .timeline{min-height:73px;gap:18px}.versus{gap:10px}.team-switch{font-size:22px;gap:6px}
+  .versus>.cut{font-size:18px}.score{font-size:25px}
+  .game-btn{min-width:43px;font-size:13px;gap:2px}
+  .scenarios{font-size:14px;padding:9px;gap:6px}.progress{gap:4px}.best{margin-right:5px}
+  .field{padding:20px 24px}.practice{padding-inline:18px}
+  .read{gap:16px}.read-num strong{font-size:75px}.read-num>div span{font-size:36px}
+  .read-num>span{font-size:14px}.read-copy h1{font-size:27px}
+  .net{--left:32%;--right:36%}.net-role{gap:6px;padding-left:15px;padding-right:12px}
+  .net-role>span:first-of-type{display:none}.net-role .pips{max-width:24px}
+  .net-role .pips em{width:9px;height:9px}.net-token{gap:7px;font-size:16px}
+  .net-foot{font-size:14px}.net-foot .ghost-cta{gap:3px;font-size:13px}
+  .lineup{margin-top:16px;padding:21px 18px}.lineup .patch{width:19px;height:19px}
+  .assign td{font-size:14px}.role{font-size:14px}.role svg{width:17px}
+  .assign th,.assign td{padding:11px 8px}
+  .draft-layout{grid-template-columns:minmax(290px,.92fr) minmax(0,1.65fr);gap:15px}
+  .choice-top{padding:18px}
+  .pool-grid{padding-inline:19px}.pool-line,.pool-head{gap:14px}
+}
+@media screen and (max-width:847px){
+  .top .wrap{display:grid;height:auto;grid-template-columns:auto 1fr;gap:3px;align-items:center;padding-top:8px}
+  .actions{justify-content:end;gap:5px}
+  .top nav{grid-column:1/-1;grid-row:2;display:flex;justify-content:space-between;gap:0}
+  .tab{height:45px;flex:1;font-size:15px;white-space:nowrap;gap:7px}
+  .tab svg{display:block}
+  .coverage{display:block}
+  .field{padding:20px 28px;gap:12px}
+  .practice{margin-top:15px;display:grid;gap:0 24px;grid-template-columns:repeat(2,minmax(0,1fr));padding:12px 22px 18px}
+  .practice>header,.practice .tests,.practice>small{grid-column:1/-1}
+  .practice .goal{display:flex;flex-direction:column;justify-content:flex-start}
+  .practice .goal p{margin-bottom:12px}
+  .goal .wide{margin-top:auto}
+  .net{--left:30%;--right:34%}
+  .net-role{gap:9px;padding-right:14px;padding-left:17px}
+  .net-role>span:first-of-type{display:block}
+  .net-token{font-size:17px}
+  .read{gap:28px}.read-copy h1{font-size:30px}.read p{font-size:17px}
+  .trial-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px}
+  .timeline{gap:14px}
+  .tools{max-width:23%}
+  .status-line>div{gap:13px}.filler{display:none}
+  .scope{flex-wrap:wrap;gap:8px 24px}.scope p{flex:1 0 100%;max-width:none}
+  .lineup header{align-items:flex-start}
+  .table-wrap .patch{display:none}.assign th:first-child{width:13%}
+  .staff-notes header,.records header,.brief-head,.page-head,.draft-controls{align-items:flex-start;flex-direction:column}
+  .draft-controls,.page-head{gap:12px;padding-block:5px 17px}
+  .draft-controls .field-row{max-width:none;width:100%}
+  .draft-layout{display:block}
+  .draft-input{margin-bottom:17px}
+  .choice-top{min-height:0}
+  .pick-list{max-height:190px}
+  .step{font-size:15px}
+  .pool-line,.pool-head{grid-template-columns:110px minmax(0,1fr) minmax(0,1fr)}
+  .pool-name{gap:20px}.pool-line h2{font-size:16px}
+  .brief{padding:20px}
+  .lesson-block>section+section{padding-left:0;border:0}
+  .brief-scores{justify-content:space-between;gap:12px}
+  .brief-scores b{margin:4px 0;display:block}
+}
+@media screen and (max-width:710px){
+  .timeline{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:10px 0;gap:5px 12px}
+  .tools{grid-area:1/2;max-width:170px}.versus{grid-column:1;min-height:40px}
+  .progress{grid-column:1/-1;justify-content:space-between;gap:6px}
+  .progress .game-btn{flex:1;max-width:115px;font-size:14px;gap:5px}
+  .status-line{min-height:50px;gap:4px;flex-wrap:wrap;padding:4px 0}
+  .status-line>div{flex-wrap:wrap;gap:4px 12px}.status-line .text,.example{font-size:13px}
+  .top .tab{font-size:14px;padding:0 8px;flex:auto}
+  .tab:after{inset-inline:3px}
+  .lineup .table-wrap table,.lineup tbody,.lineup tr,.lineup td,.lineup tbody th{display:block;width:100%;border:0}
+  .assign thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+  .assign tbody{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(184px,100%),1fr));gap:16px}
+  .assign tbody th{background:#e6e9e6}.assign tbody td{border-bottom:1px solid var(--rule);display:grid;gap:8px;grid-template-columns:minmax(72px,34%) minmax(0,1fr)}
+  .assign tbody td:before{content:attr(data-position);font-size:14px;color:var(--muted);font-weight:510}
+  .assign tbody td>span{font-size:15px}
+  .lineup .legend{border:0}.legend span{margin-left:0;width:100%}
+  .lineup header{flex-wrap:wrap}
+  .lineup header .outline{font-size:14px;min-height:37px;padding-block:7px}
+  .net{--left:33%;--right:37%}
+  .trial-list{display:block}
+  .pool-line,.pool-name{display:flex;flex-direction:column;align-items:stretch;gap:12px}
+  .pool-line label span{display:block}
+  .pool-head{display:none}.pool-name{padding-block:16px}
+  .pool-save{position:sticky;bottom:0;background:var(--white)}
+  .pool-save button{flex-shrink:0}
+  .finished{padding:23px}.finished .mark{width:62px}
+  .records{padding:0 14px}.rec-team{grid-template-columns:1fr}.rec-team small{grid-column:1}
+  .record header{display:block}.record h3{margin-bottom:8px}
+  .top .tab svg{display:none}
+  .pool-save .primary,.field-row .outline,.field-row .primary{font-size:14px;padding-inline:14px}
+  footer>div{flex-wrap:wrap;gap:2px 18px}
+  footer>div span{width:100%}
+}
+@media screen and (max-width:540px){
+  .wrap{width:calc(100% - 24px)}
+  .brand{gap:6px}.brand strong{font-size:18px}.mark{width:30px}
+  .actions{gap:0}.actions .icon-btn,.actions .locale{min-width:33px;min-height:38px;height:38px}
+  .actions .icon-btn[data-do="help"]{display:none}
+  .file{padding:0 8px;height:34px;font-size:14px;margin-left:3px}
+  .file svg{display:none}.tab{height:42px}
+  .top .tab{font-size:13.5px;padding:0 3px;letter-spacing:-.016em}
+  .team-switch{font-size:20px;gap:5px;min-height:38px}
+  .team-switch svg{width:15px}
+  .versus{gap:7px}.versus>.cut{font-size:17px}.score{font-size:22px;gap:3px}
+  .tools{max-width:129px}
+  .scenarios{font-size:13px;padding:8px;max-width:121px}.scenarios>svg:first-child{display:none}
+  .timeline{padding-top:5px;padding-bottom:9px;gap:4px 7px}
+  .game-btn{min-width:38px}
+  .field,.practice,.lineup,.brief,.turns,.pool-grid{border-radius:12px}
+  .field{padding:13px 20px 17px;gap:12px}.stitch{inset:6px}.stitch:after{top:-7px;height:6px;width:48px}
+  .field-top{font-size:14px}.math{font-size:13px}
+  .read{gap:16px;align-items:center;padding-bottom:2px}
+  .read-num{max-width:30%}.read-num strong{font-size:clamp(56px,14vw,72px)}
+  .read-num>div{gap:2px}.read-num>div span{font-size:29px}
+  .read-num>span{font-size:13px;max-width:11ch}
+  .read-copy h1{font-size:clamp(23px,5.7vw,30px)}
+  .read p{font-size:15px;margin-top:6px}
+  .net{--left:32%;--right:36%;margin:0}
+  .net-role,.net-token{font-size:15.5px;gap:6px}
+  .net-token{padding-left:8px;padding-right:9px}
+  .net-token .patch{width:20px;height:20px}
+  .net-token:before,.net-role>span:first-of-type,.net-token .ic{display:none}
+  .net-role{padding-inline:12px 9px;height:54px}
+  .net-role .pips{flex:0 0 10px;display:grid;grid-template-columns:1fr}
+  .net-role .pips em{width:8px;height:7px}
+  .net-role .pips:has(:nth-child(4)){grid-template-columns:1fr 1fr;gap:2px}
+  .net-role small{font-size:12.5px}
+  .net-foot{flex-wrap:wrap;gap:6px 9px;line-height:1.32}.net-foot span{flex:1 0 79%}
+  .routes path:nth-child(1){stroke-width:16px}.routes path:nth-child(2){stroke-width:9px}
+  .routes path:nth-child(3){stroke-width:7px}
+  .practice{display:flex;padding:13px 18px 16px;margin-top:13px}
+  .practice>header{padding-bottom:6px}.practice h2{font-size:22px}
+  .practice h3{font-size:17px}.practice .goal{padding-block:14px 16px}
+  .practice .tests{padding-top:9px}
+  .trial-row{min-height:42px}
+  .lineup{padding:18px}.lineup h2{font-size:22px}
+  .phases,.split-ledger{grid-template-columns:minmax(0,1fr)}
+  .step{font-size:15px;gap:9px}
+  .pool-grid,.turns,.choice-top,.brief{padding:16px}
+  .draft-controls,.page-head{gap:13px}
+  .pool-name{padding-top:0}.pool-save{align-items:flex-start;flex-direction:column;gap:3px}.pool-save>.primary{width:100%}
+  .panel-head{padding:12px 16px}
+  .panel-head h2{font-size:22px}.panel-content{padding:18px}
+  .panel-content .menu-grid button{padding-inline:9px;font-size:14px}
+  .panel-content .inline-row select{min-width:128px}.panel-content .inline-row{gap:10px}
+  .brief-scores{padding:12px;gap:9px;font-size:13.5px}
+  .brief-scores b{font-size:15px}
+  .staff-notes header{flex-direction:row;align-items:center}
+  .finished .mark{display:none}.brief .lineup{margin-top:16px}
+  .turns-head{font-size:17px}.scope{justify-content:start}
+}
+@media screen and (max-width:379px){
+  .wrap{width:calc(100% - 16px)}.actions .icon-btn,.actions .locale{min-width:30px}
+  .actions .icon-btn svg{width:16px}
+  .actions .file{font-size:13px;padding:0 6px}
+  .brand .mark{width:25px}.brand strong{font-size:17px}
+  .top .tab{font-size:12.8px}
+  .field{padding-inline:14px}.field-top i{margin-inline:4px}
+  .read{gap:12px}.read-copy h1{font-size:21px}.read p{font-size:14px}
+  .read-num strong{font-size:47px}.read-num>div span{font-size:26px}
+  .read-num>span{font-size:12px}
+  .tools,.scenarios{max-width:99px}.versus .cut{font-size:16px}
+  .net-role,.net-token{font-size:14px}
+  .net-role{padding-right:7px}.net-role small{font-size:12px}
+  .net-token,.net-role{gap:4px}.net-token .patch{width:16px;height:16px}
+  .status-line .text{font-size:12.5px}
+  .status-line .text svg{display:none}
+  .status-line>div{gap:4px 8px}.example{font-size:12.5px}
+  .practice{padding-inline:12px}.practice>header h2{font-size:20px}
+  .trial-row{grid-template-columns:18px 20px minmax(42px,1fr) 90px 8px}
+  .best{margin-right:0}.progress{gap:4px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .strand .signal{display:none}
+}
+#approved-print{display:none}
+@media print{
+  #approved-print{display:block}
+  body:has(#approved-print) #app,#app .brief .staff-notes,#app .brief .history-list{display:none!important}
+  @page{size:auto;margin:12mm}
+  :root{background:white;color:#111;font-size:10pt}
+  .top,.jump,.timeline,.status-line,button,.noprint,footer,.panel-head,dialog,#status{display:none!important}
+  .legend{padding-top:5pt;break-before:avoid}
+  .legend svg{display:block;width:10pt;height:10pt;color:#111}
+  .wrap{width:100%}.brief,.records,.lineup{box-shadow:none;border:0;padding:0}
+  .brief-head{padding-bottom:4mm;border-bottom:2px solid black}
+  .brief-head h1{font-size:24pt}.brief-head p,.brief-read{font-size:12pt}
+  .brief-scores{background:white;color:#111;padding:0;gap:20pt;margin-top:4mm}
+  .brief-scores b,.brief .role,.assign .trial,.assign .vacant{color:#111}
+  .lesson-block{display:flex;gap:12pt;padding-block:8pt;margin-top:10pt;break-inside:avoid}
+  .lesson-block>section{flex:1 1 0;min-width:0;padding-inline:0!important}
+  .lesson-block>section+section{border:0}
+  .checklist li,.lesson-block p,.brief-caveat,.scope-note,.lineup p,.legend,.rec-team small,.record header small,.staff-notes p{font-size:10pt}
+  .checklist li{gap:4px}.minor-title,h3{font-size:12pt}.brief .lineup h2{font-size:15pt}
+  .lineup{break-inside:avoid}.lineup header{margin-bottom:9px}
+  .assign th,.assign td,.role{padding:5pt 2pt;font-size:10pt}.assign .patch,.role svg{display:none}
+  .assign .cut{white-space:normal;overflow:visible}.assign .trial .ic,.legend svg{display:block!important}
+  .assign td>span{flex-wrap:wrap;font-size:10pt}
+  .rec-team div>span{font-size:10pt;padding:2px}
+  .record{padding:5pt 0}.record header{padding:2pt 0}.rec-team{margin:5pt 0}
+  .staff-notes{break-inside:avoid;margin-block:11pt;padding-block:9pt}
+  .history-list{break-inside:avoid}
+  .history-list>summary{font-size:13pt;break-after:avoid}
+  .history-list>.records,.history-list>.records>.record:first-child{break-before:avoid}
+  .history-list>.records{display:block}
+}

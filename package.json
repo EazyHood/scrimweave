@@ -1,0 +1,26 @@
+{
+  "name": "scrimweave",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A coach's offline worksheet for rehearsing hard Fearless drafts and choosing role practice.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "build": "node tools/build.mjs",
+    "kotlin": "node tools/kotlin.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node tools/compare.mjs",
+    "kit": "npm run build && node tools/audit.mjs && node tools/rehearsal.mjs",
+    "evidence": "node tools/proof.mjs && node tools/check-routes.mjs && node tools/check-pair.mjs",
+    "verify": "npm run kotlin && npm test && npm run check && npm run kit"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "6.0.0",
+    "@fontsource/saira-condensed": "6.0.0",
+    "esbuild": "0.28.2"
+  }
+}

@@ -1,0 +1,72 @@
+/* The session report uses the same dark ink and woven patches as the board. */
+.tape,.bands,.bands span,.tape-card header,.tape-card header strong,.op-result,.sightings li,.joint-record .legend,.joint-games+.legend{
+  display:flex;align-items:center;gap:8px
+}
+.tape{
+  background:var(--white);border:1px solid var(--rule);padding:20px 26px;
+  margin-top:19px;border-radius:var(--radius);gap:14px 22px;flex-wrap:wrap
+}
+.tape>div{flex:1 1 395px}
+.tape h2{font-size:21px}
+.tape p,.reel>p,.log-proof{font-size:15px;color:#475162;margin-top:5px}
+.tape p,.tape h2,.reel,.log-proof{overflow-wrap:anywhere}
+.reel>.live-test{margin:13px 0 16px;padding:13px 15px;border-left:4px solid var(--sea);background:#edf5ee;color:#143734}
+.tape-cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));margin:16px 0}
+.tape-card{border:1px solid var(--rule);border-radius:12px;display:flex;flex-direction:column;overflow:hidden}
+.tape-card header{padding:11px 15px;justify-content:space-between;border-bottom:1px solid var(--rule);background:var(--paper);flex-wrap:wrap}
+.tape-card header h3{font-size:18px;margin:0}
+.tape-card.passes header{background:#e4f4eb;color:#135c4b}
+.tape-card.strained header{background:#ffe8d9;color:#872b0f}
+.tape-card header strong{font-size:18px;letter-spacing:-.025em}
+.bands{align-items:stretch;padding:15px;gap:12px}
+.bands>div{flex:1;min-width:0}
+.bands>div+div{border-left:1px solid var(--rule);padding-left:12px}
+.bands h4{margin:0 0 7px;font-size:14px;color:var(--muted);font-weight:570}
+.bands span{font-size:15px;line-height:1.2;font-weight:630;padding:4px 0}
+.bands .patch{width:18px;height:18px}
+.op-result{margin-top:auto;align-items:stretch;flex-direction:column;padding:0 15px 15px}
+.op-result p{font-size:15px;border-top:1px solid var(--rule);padding-top:12px;margin:0 0 5px}
+.sightings{display:grid;gap:2px;margin:0 0 14px;list-style:none;padding:0}
+.sightings li{border-bottom:1px solid var(--rule);padding:9px 0;font-size:14px;flex-wrap:wrap;gap:8px 14px}
+.sightings li b{font-size:16px;flex:1 1 85px}
+.sightings li span{font-weight:525;color:#374456}
+.joint-games+.legend{flex-wrap:wrap;margin:0 0 13px}
+@media screen and (max-width:680px){
+  .tape{padding:16px 17px}
+  .tape button{width:100%}
+  .sightings li{align-items:start;flex-direction:column;gap:4px}
+  .tape-card header{padding:11px 12px}
+  .bands{padding:12px}
+  .op-result{padding-inline:12px}
+}
+@media screen and (max-width:400px){
+  .bands .patch{display:none}
+  .op-result button{font-size:14px;padding-inline:8px;white-space:normal}
+}
+@media print{
+  .tape{display:none}
+  .log-proof{font-size:10pt;break-before:avoid;break-after:avoid;margin:3pt 0 6pt;color:#111}
+}
+/* Keep three complete rounds visible at once on a coach's laptop. */
+dialog.large:has(.reel){width:min(1120px,94vw)}
+.tape-card header h3{letter-spacing:-.035em}
+.tape-card header strong{font-variant-numeric:tabular-nums}
+.op-result p{line-height:1.36}
+.tape-card.strained .op-result .outline{color:white;background:var(--navy);border-color:var(--navy)}
+.tape-card.strained .op-result .outline:hover{background:#273a62}
+.reel>h3{font-size:20px;letter-spacing:-.033em;margin-bottom:4px}
+.sightings li b{display:flex;align-items:center;gap:8px;min-width:0}
+.sightings li b .patch{height:19px;width:19px}
+.sightings li span{padding:5px 11px;border-radius:5px}
+.sightings .early{background:#e2eee8;color:#124335}
+.sightings .late{background:#f0ecf9;color:#4c3a74}
+@media screen and (min-width:780px){
+  .sightings li{display:grid;grid-template-columns:minmax(128px,1fr) repeat(var(--logs),minmax(0,1fr));gap:7px 9px}
+  .sightings li span{padding:7px 8px;text-align:center}
+  .reel .tape-cards:has(.tape-card:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media screen and (max-width:470px){
+  .sightings li{display:grid;grid-template-columns:1fr 1fr}
+  .sightings li b{grid-column:1 / -1}
+  .sightings li span{padding:5px 8px;grid-column:auto!important}
+}

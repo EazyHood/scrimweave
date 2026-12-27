@@ -1,0 +1,85 @@
+.twoside{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;padding:19px 26px;border-radius:var(--radius);margin-top:19px;border:1px solid #b5cfc8;background:#eef5ee}
+.twoside.tight{border-color:#eabca4;background:#fff0e4}
+.twoside>div:first-child{flex:1 1 340px}
+.twoside h2{font-size:21px}
+.twoside p{font-size:15px;margin-top:4px;color:#475162}
+.twoside button{background:var(--white)}
+.twoside button:hover{background:var(--navy);color:white}
+.sumline,.joint-action,.joint-games th span,.joint-games td span{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.sumline{font-size:15px;gap:10px}
+.sumline i{font-style:normal;color:var(--muted)}
+.sumline b{font-weight:760}
+.sumline strong{color:#075646;letter-spacing:-.018em;font-size:18px}
+.tight .sumline strong{color:#932e13}
+.brief .twoside{padding:16px 0;background:transparent;border:0;border-top:1px solid var(--rule);border-radius:0}
+.brief .twoside>p{width:100%}
+.joint-card{background:#172139;color:var(--white);padding:20px 22px;border-radius:10px;margin-bottom:14px}
+.joint-card .sumline,.joint-card .sumline i{color:#cfdbeb;font-size:17px}
+.joint-card .sumline strong{color:var(--sun);font-size:22px}
+.joint-card h3{font-size:23px}
+.joint-card p{font-size:15px;color:#cdd9ed}
+.shared-cut{padding:13px 17px 15px;margin:11px 0 14px;border-left:4px solid var(--orange);background:#fff0e4}
+.shared-cut p{margin-top:5px}
+.joint-action{gap:14px;justify-content:space-between;padding:9px 0 16px}
+.joint-action>div{display:grid;align-items:start;gap:5px;flex:1 1 230px}
+.joint-games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(326px,100%),1fr));gap:18px;margin:12px 0}
+.joint-games table{table-layout:fixed;width:100%;border-spacing:0;font-size:15px}
+.joint-games th,.joint-games td{padding:7px 5px;border-bottom:1px solid var(--rule);text-align:left}
+.joint-games thead th{background:#e9ece9}
+.joint-games th:first-child{width:30%;font-size:14px}
+.joint-games .patch,.joint-games th svg{width:17px;height:17px}
+.joint-games .missing{color:#963116;font-weight:720;background:#ffe7d9}
+.joint-games .missing svg{display:inline;vertical-align:middle}
+.joint-games td span,.joint-games th span{line-height:1.22;gap:5px}
+@media screen and (max-width:900px){
+ .twoside{padding:17px}.twoside>div:first-child{flex-basis:100%}
+ .twoside .sumline{margin-right:auto}
+}
+@media screen and (max-width:510px){
+ .joint-card{padding:15px 16px}
+ .sumline{gap:8px 6px}
+ .joint-card .sumline{font-size:16px}
+ .joint-card .sumline strong{font-size:19px}
+ .joint-card h3{font-size:20px}
+ .sumline strong{width:100%}
+ .sumline>svg,.joint-games td .patch,.joint-games th svg{display:none}
+ .twoside>button,.joint-action>button{width:100%}
+ .joint-games th,.joint-games td{font-size:14px;padding:6px 3px}
+}
+@media screen and (max-width:360px){
+ .joint-games th,.joint-games td,.joint-games th:first-child{font-size:13px}
+}
+@media print{
+ .brief .twoside{gap:6pt;margin-top:9pt;break-inside:avoid;padding:8pt 0 0}
+ .twoside p,.twoside .sumline,.twoside .sumline strong{font-size:10pt;color:#111}
+ .twoside .sumline{gap:5pt}
+}
+
+
+.share-settings{display:grid;gap:4px;margin-bottom:15px}
+.share-settings label{min-height:42px;display:flex;align-items:center;gap:11px;cursor:pointer}
+.share-settings input{accent-color:var(--sea);width:19px;height:19px;flex:none}
+.share-settings label:has(:disabled){color:#66717c;cursor:default}
+.frozen{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 28px;background:var(--navy);color:#e4edef;padding:16px 23px;margin:22px 0 17px;border-radius:10px}
+.frozen b{font-size:23px;color:var(--sun);letter-spacing:-.04em}
+.rights{margin:20px 0;font-size:14px}
+.rights summary{font-weight:640;cursor:pointer}
+.rights pre{white-space:pre-wrap;font-size:14px}
+.joint-record{border-block:1px solid var(--rule);padding:21px 0 10px;margin:24px 0}
+.joint-record p{font-size:15px;color:var(--muted);margin:6px 0}
+.joint-record .joint-games{margin-top:17px}
+@media print{
+  .joint-record{padding:10pt 0;margin:11pt 0}
+  .joint-record p,.joint-record table th,.joint-record table td,.joint-record .responses-head span,.route-list .responses-head span{font-size:10pt}
+  .joint-record table th,.joint-record table td{padding:4pt 2pt}
+  .joint-record table{break-inside:avoid}
+  .joint-record .responses-head h2{font-size:15pt}
+  .joint-record .responses-head,.joint-record>p,.route-list .responses-head{break-after:avoid}
+  .joint-record .joint-games{display:grid;grid-template-columns:1fr 1fr;gap:11pt;margin:10pt 0}
+  .joint-record .joint-games .patch,.joint-record .joint-games th svg{display:none}
+  .joint-record .shared-cut{break-inside:avoid;color:#111}
+  .joint-record .joint-games th:first-child{width:32%}
+  .record,.lesson-block li,.assign tr,.rec-team,.route-list tr{break-inside:avoid}
+  .brief .assign td>span{align-items:baseline}
+  .brief .assign .cut{min-width:0}
+}
